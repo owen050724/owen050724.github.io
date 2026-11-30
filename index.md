@@ -32,7 +32,7 @@ description: Security researcher and Computer Engineering student at SeoulTech f
       </div>
       <div>
         <dt>Vendor-confirmed outcomes</dt>
-        <dd>19</dd>
+        <dd>18</dd>
       </div>
       <div>
         <dt>Conference paper award</dt>

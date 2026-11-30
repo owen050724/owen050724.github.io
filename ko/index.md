@@ -36,7 +36,7 @@ permalink: /ko/
       </div>
       <div>
         <dt>벤더가 확인한 성과</dt>
-        <dd>19</dd>
+        <dd>18</dd>
       </div>
       <div>
         <dt>학술대회 논문 수상</dt>
