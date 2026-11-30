@@ -23,18 +23,18 @@ permalink: /ko/vulnerabilities/
     <dl class="vulnerability-summary-list">
       <div class="summary-metric">
         <dt>벤더가 확인한 성과</dt>
-        <dd>16</dd>
+        <dd>19</dd>
       </div>
       <div class="summary-metric">
         <dt>CVE ID가 부여된 취약점</dt>
-        <dd>9</dd>
+        <dd>12</dd>
       </div>
       <div class="summary-metric">
         <dt>제품 / 워크스페이스</dt>
         <dd>40</dd>
       </div>
     </dl>
-    <p class="summary-period">2026년 3월 22일부터 9월 2일까지의 보고 활동을 기록했습니다. 기존 집계 16건은 벤더 또는 제품을 명시한 11건과 공개를 조율 중인 익명 벤더 확인 사례 5건으로 구성됩니다. 아래에 새로 연결한 ToolJet 권고문 3건은 기존 집계와의 대응이 아직 확인되지 않아 총계를 유지했습니다. 각 취약점은 CVE 부여 여부나 공개 일정상의 개별 이력과 관계없이 한 번만 집계합니다.</p>
+    <p class="summary-period">2026년 3월 22일부터 9월 2일까지의 보고 활동을 기록했으며, 아래 ToolJet 기록 3건은 11월 30일에 확인했습니다. 성과 19건은 벤더 또는 제품을 명시한 14건과 공개를 조율 중인 익명 벤더 확인 사례 5건으로 구성됩니다. 11월 9일 공개된 ToolJet 취약점 3건은 기존 집계와 별개이며, 11월 26일(UTC) CVE 공개로 CVE ID가 부여된 취약점은 12건이 되었습니다. 각 취약점은 CVE 부여 여부나 공개 일정상의 개별 이력과 관계없이 한 번만 집계합니다.</p>
   </section>
 
   <section class="selected-vulnerabilities" aria-labelledby="selected-vulnerabilities-title">
@@ -314,37 +314,46 @@ permalink: /ko/vulnerabilities/
   <section class="selected-vulnerabilities" aria-labelledby="tooljet-public-advisories-title">
     <header class="section-introduction">
       <h2 id="tooljet-public-advisories-title">추가 공개된 ToolJet 권고문</h2>
-      <p>2026년 11월 9일 공개되었습니다. 세 권고문 모두 <code>owen050724</code>를 Reporter로 명시하며, 2026년 11월 16일 확인 기준 CVE 번호는 기재되어 있지 않습니다. 기존 성과 집계에 포함되었는지는 아직 확인되지 않았습니다.</p>
+      <p>권고문은 2026년 11월 9일, 대응하는 CVE 레코드는 VulnCheck가 11월 26일 UTC(한국 시각 11월 27일)에 공개했습니다. 공식 CVE 레코드는 아래 보고서들을 직접 참조하며 <code>owen050724</code>를 Reporter로 명시합니다. 각 취약점은 위 성과 및 CVE 집계에 한 번씩 포함됩니다.</p>
     </header>
     <div class="vulnerability-record-list">
       <article class="vulnerability-record" id="ghsa-69p8-5h7m-23cm">
-        <header class="vulnerability-record-header">
-          <p class="vulnerability-identifier">GHSA-69p8-5h7m-23cm · ToolJet</p>
+        <header class="vulnerability-record-header" id="cve-2026-137532">
+          <p class="vulnerability-identifier">CVE-2026-137532 · ToolJet</p>
           <h3>워크스페이스 간 파일 노출</h3>
         </header>
         <p>인증된 사용자가 대상 파일의 UUID를 알고 있으면 다른 워크스페이스에 저장된 파일 내용을 읽을 수 있었습니다.</p>
-        <nav class="entry-links" aria-label="GHSA-69p8-5h7m-23cm 원문">
-          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-69p8-5h7m-23cm" target="_blank" rel="noopener noreferrer">벤더 권고문 <span aria-hidden="true">↗</span></a>
+        <nav class="entry-links" aria-label="CVE-2026-137532 공개 기록">
+          <a href="https://nvd.nist.gov/vuln/detail/cve-2026-137532" target="_blank" rel="noopener noreferrer">NVD <span aria-hidden="true">↗</span></a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-137532" target="_blank" rel="noopener noreferrer">CVE <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-69p8-5h7m-23cm" target="_blank" rel="noopener noreferrer">보고서 (GHSA-69p8-5h7m-23cm) <span aria-hidden="true">↗</span></a>
+          <a href="https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-idor-via-get-api-files-id-endpoint" target="_blank" rel="noopener noreferrer">VulnCheck 권고문 <span aria-hidden="true">↗</span></a>
         </nav>
       </article>
       <article class="vulnerability-record" id="ghsa-fh59-qrp9-3r65">
-        <header class="vulnerability-record-header">
-          <p class="vulnerability-identifier">GHSA-fh59-qrp9-3r65 · ToolJet</p>
+        <header class="vulnerability-record-header" id="cve-2026-137534">
+          <p class="vulnerability-identifier">CVE-2026-137534 · ToolJet</p>
           <h3>REST 쿼리 메타데이터를 통한 워크스페이스 시크릿 노출</h3>
         </header>
         <p>영향받는 REST 쿼리를 실행할 수 있는 저권한 사용자가 반환된 요청 메타데이터에서 평문 워크스페이스 시크릿을 받을 수 있었습니다.</p>
-        <nav class="entry-links" aria-label="GHSA-fh59-qrp9-3r65 원문">
-          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-fh59-qrp9-3r65" target="_blank" rel="noopener noreferrer">벤더 권고문 <span aria-hidden="true">↗</span></a>
+        <nav class="entry-links" aria-label="CVE-2026-137534 공개 기록">
+          <a href="https://nvd.nist.gov/vuln/detail/cve-2026-137534" target="_blank" rel="noopener noreferrer">NVD <span aria-hidden="true">↗</span></a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-137534" target="_blank" rel="noopener noreferrer">CVE <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-fh59-qrp9-3r65" target="_blank" rel="noopener noreferrer">보고서 (GHSA-fh59-qrp9-3r65) <span aria-hidden="true">↗</span></a>
+          <a href="https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-secret-disclosure-via-rest-query-metadata" target="_blank" rel="noopener noreferrer">VulnCheck 권고문 <span aria-hidden="true">↗</span></a>
         </nav>
       </article>
       <article class="vulnerability-record" id="ghsa-6c72-fxvv-xp9f">
-        <header class="vulnerability-record-header">
-          <p class="vulnerability-identifier">GHSA-6c72-fxvv-xp9f · ToolJet</p>
+        <header class="vulnerability-record-header" id="cve-2026-137535">
+          <p class="vulnerability-identifier">CVE-2026-137535 · ToolJet</p>
           <h3>OAuth URL 생성 과정의 워크스페이스 간 시크릿 노출</h3>
         </header>
         <p>인증된 사용자가 대상 워크스페이스·환경 ID와 시크릿 이름을 알고 있으면 생성된 OAuth URL을 통해 다른 워크스페이스의 평문 시크릿을 얻을 수 있었습니다.</p>
-        <nav class="entry-links" aria-label="GHSA-6c72-fxvv-xp9f 원문">
-          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-6c72-fxvv-xp9f" target="_blank" rel="noopener noreferrer">벤더 권고문 <span aria-hidden="true">↗</span></a>
+        <nav class="entry-links" aria-label="CVE-2026-137535 공개 기록">
+          <a href="https://nvd.nist.gov/vuln/detail/cve-2026-137535" target="_blank" rel="noopener noreferrer">NVD <span aria-hidden="true">↗</span></a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-137535" target="_blank" rel="noopener noreferrer">CVE <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-6c72-fxvv-xp9f" target="_blank" rel="noopener noreferrer">보고서 (GHSA-6c72-fxvv-xp9f) <span aria-hidden="true">↗</span></a>
+          <a href="https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-secret-disclosure-via-fetch-oauth2-base-url" target="_blank" rel="noopener noreferrer">VulnCheck 권고문 <span aria-hidden="true">↗</span></a>
         </nav>
       </article>
     </div>
@@ -376,6 +385,26 @@ permalink: /ko/vulnerabilities/
       <p>2026년의 주요 이력 중 공개 가능한 항목을 최신순으로 정리했습니다.</p>
     </header>
     <ol class="timeline-list">
+      <li class="timeline-entry">
+        <div class="timeline-date">
+          <time datetime="2026-11-26">11월 26일 (UTC)</time>
+          <span>CVE 레코드 공개</span>
+        </div>
+        <div>
+          <h3>ToolJet</h3>
+          <p>11월 9일 공개된 보고서 3건에 대해 VulnCheck가 <a href="{{ '/ko/vulnerabilities/' | relative_url }}#cve-2026-137532">CVE-2026-137532</a>, <a href="{{ '/ko/vulnerabilities/' | relative_url }}#cve-2026-137534">CVE-2026-137534</a>, <a href="{{ '/ko/vulnerabilities/' | relative_url }}#cve-2026-137535">CVE-2026-137535</a>를 공개했습니다.</p>
+        </div>
+      </li>
+      <li class="timeline-entry">
+        <div class="timeline-date">
+          <time datetime="2026-11-09">11월 9일</time>
+          <span>권고문 공개</span>
+        </div>
+        <div>
+          <h3>ToolJet</h3>
+          <p>워크스페이스 간 파일 노출, REST 쿼리 메타데이터의 시크릿 노출, OAuth URL 생성 과정의 워크스페이스 간 시크릿 노출에 관한 보고서 3건이 공개되었습니다.</p>
+        </div>
+      </li>
       <li class="timeline-entry">
         <div class="timeline-date">
           <time datetime="2026-10-08">10월 8일</time>

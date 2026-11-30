@@ -28,11 +28,11 @@ description: Security researcher and Computer Engineering student at SeoulTech f
     <dl class="metric-strip">
       <div>
         <dt>Findings with CVE IDs</dt>
-        <dd>9</dd>
+        <dd>12</dd>
       </div>
       <div>
         <dt>Vendor-confirmed outcomes</dt>
-        <dd>16</dd>
+        <dd>19</dd>
       </div>
       <div>
         <dt>Conference paper award</dt>

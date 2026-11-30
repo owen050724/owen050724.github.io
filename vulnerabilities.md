@@ -21,18 +21,18 @@ permalink: /vulnerabilities/
     <dl class="vulnerability-summary-list">
       <div class="summary-metric">
         <dt>Vendor-confirmed outcomes</dt>
-        <dd>16</dd>
+        <dd>19</dd>
       </div>
       <div class="summary-metric">
         <dt>Findings with CVE IDs</dt>
-        <dd>9</dd>
+        <dd>12</dd>
       </div>
       <div class="summary-metric">
         <dt>Products / workspaces</dt>
         <dd>40</dd>
       </div>
     </dl>
-    <p class="summary-period">Report activity recorded from March 22 through September 2, 2026. The retained tally of 16 outcomes comprises eleven identified cases and five additional vendor-confirmed cases under coordinated disclosure. The three newly linked ToolJet advisories below have not yet been reconciled with this tally; totals remain unchanged. Each finding is counted once, regardless of CVE assignment or timeline milestones.</p>
+    <p class="summary-period">Report activity recorded from March 22 through September 2, 2026; the three ToolJet records below were checked on November 30. The 19 outcomes comprise fourteen identified cases and five additional vendor-confirmed cases under coordinated disclosure. The three ToolJet findings disclosed on November 9 are separate from the previously counted cases; their November 26 (UTC) CVE publication brings the number of findings with CVE IDs to 12. Each finding is counted once, regardless of CVE assignment or timeline milestones.</p>
   </section>
 
   <section class="selected-vulnerabilities" aria-labelledby="selected-vulnerabilities-title">
@@ -308,37 +308,46 @@ permalink: /vulnerabilities/
   <section class="selected-vulnerabilities" aria-labelledby="tooljet-public-advisories-title">
     <header class="section-introduction">
       <h2 id="tooljet-public-advisories-title">Additional Published ToolJet Advisories</h2>
-      <p>Published November 9, 2026. All three advisories credit <code>owen050724</code> as Reporter and list no CVE identifier as of November 16, 2026. Their inclusion in the existing outcome tally remains unconfirmed.</p>
+      <p>Advisories published November 9, 2026; corresponding CVE records published by VulnCheck on November 26 UTC (November 27 KST). The official CVE records directly reference the reports below and credit <code>owen050724</code> as Reporter. Each finding is included once in the outcome and CVE counts above.</p>
     </header>
     <div class="vulnerability-record-list">
       <article class="vulnerability-record" id="ghsa-69p8-5h7m-23cm">
-        <header class="vulnerability-record-header">
-          <p class="vulnerability-identifier">GHSA-69p8-5h7m-23cm · ToolJet</p>
+        <header class="vulnerability-record-header" id="cve-2026-137532">
+          <p class="vulnerability-identifier">CVE-2026-137532 · ToolJet</p>
           <h3>Cross-workspace file disclosure</h3>
         </header>
         <p>An authenticated user who knew a target file UUID could read stored file contents from another workspace.</p>
-        <nav class="entry-links" aria-label="Source for GHSA-69p8-5h7m-23cm">
-          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-69p8-5h7m-23cm" target="_blank" rel="noopener noreferrer">Vendor advisory <span aria-hidden="true">↗</span></a>
+        <nav class="entry-links" aria-label="Public records for CVE-2026-137532">
+          <a href="https://nvd.nist.gov/vuln/detail/cve-2026-137532" target="_blank" rel="noopener noreferrer">NVD <span aria-hidden="true">↗</span></a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-137532" target="_blank" rel="noopener noreferrer">CVE <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-69p8-5h7m-23cm" target="_blank" rel="noopener noreferrer">Report (GHSA-69p8-5h7m-23cm) <span aria-hidden="true">↗</span></a>
+          <a href="https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-idor-via-get-api-files-id-endpoint" target="_blank" rel="noopener noreferrer">VulnCheck advisory <span aria-hidden="true">↗</span></a>
         </nav>
       </article>
       <article class="vulnerability-record" id="ghsa-fh59-qrp9-3r65">
-        <header class="vulnerability-record-header">
-          <p class="vulnerability-identifier">GHSA-fh59-qrp9-3r65 · ToolJet</p>
+        <header class="vulnerability-record-header" id="cve-2026-137534">
+          <p class="vulnerability-identifier">CVE-2026-137534 · ToolJet</p>
           <h3>Workspace secrets exposed through REST query metadata</h3>
         </header>
         <p>A low-privilege user allowed to run an affected REST query could receive plaintext workspace secrets in returned request metadata.</p>
-        <nav class="entry-links" aria-label="Source for GHSA-fh59-qrp9-3r65">
-          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-fh59-qrp9-3r65" target="_blank" rel="noopener noreferrer">Vendor advisory <span aria-hidden="true">↗</span></a>
+        <nav class="entry-links" aria-label="Public records for CVE-2026-137534">
+          <a href="https://nvd.nist.gov/vuln/detail/cve-2026-137534" target="_blank" rel="noopener noreferrer">NVD <span aria-hidden="true">↗</span></a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-137534" target="_blank" rel="noopener noreferrer">CVE <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-fh59-qrp9-3r65" target="_blank" rel="noopener noreferrer">Report (GHSA-fh59-qrp9-3r65) <span aria-hidden="true">↗</span></a>
+          <a href="https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-secret-disclosure-via-rest-query-metadata" target="_blank" rel="noopener noreferrer">VulnCheck advisory <span aria-hidden="true">↗</span></a>
         </nav>
       </article>
       <article class="vulnerability-record" id="ghsa-6c72-fxvv-xp9f">
-        <header class="vulnerability-record-header">
-          <p class="vulnerability-identifier">GHSA-6c72-fxvv-xp9f · ToolJet</p>
+        <header class="vulnerability-record-header" id="cve-2026-137535">
+          <p class="vulnerability-identifier">CVE-2026-137535 · ToolJet</p>
           <h3>Cross-workspace secret disclosure during OAuth URL generation</h3>
         </header>
         <p>An authenticated user who knew the target workspace/environment IDs and secret name could obtain another workspace's plaintext secret through a generated OAuth URL.</p>
-        <nav class="entry-links" aria-label="Source for GHSA-6c72-fxvv-xp9f">
-          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-6c72-fxvv-xp9f" target="_blank" rel="noopener noreferrer">Vendor advisory <span aria-hidden="true">↗</span></a>
+        <nav class="entry-links" aria-label="Public records for CVE-2026-137535">
+          <a href="https://nvd.nist.gov/vuln/detail/cve-2026-137535" target="_blank" rel="noopener noreferrer">NVD <span aria-hidden="true">↗</span></a>
+          <a href="https://www.cve.org/CVERecord?id=CVE-2026-137535" target="_blank" rel="noopener noreferrer">CVE <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/ToolJet/ToolJet/security/advisories/GHSA-6c72-fxvv-xp9f" target="_blank" rel="noopener noreferrer">Report (GHSA-6c72-fxvv-xp9f) <span aria-hidden="true">↗</span></a>
+          <a href="https://www.vulncheck.com/advisories/tooljet-before-3.21.96-lts-secret-disclosure-via-fetch-oauth2-base-url" target="_blank" rel="noopener noreferrer">VulnCheck advisory <span aria-hidden="true">↗</span></a>
         </nav>
       </article>
     </div>
@@ -370,6 +379,26 @@ permalink: /vulnerabilities/
       <p>Selected safely identifiable milestones from 2026, shown in reverse chronological order.</p>
     </header>
     <ol class="timeline-list">
+      <li class="timeline-entry">
+        <div class="timeline-date">
+          <time datetime="2026-11-26">November 26 (UTC)</time>
+          <span>CVE records published</span>
+        </div>
+        <div>
+          <h3>ToolJet</h3>
+          <p>VulnCheck published <a href="{{ '/vulnerabilities/' | relative_url }}#cve-2026-137532">CVE-2026-137532</a>, <a href="{{ '/vulnerabilities/' | relative_url }}#cve-2026-137534">CVE-2026-137534</a>, and <a href="{{ '/vulnerabilities/' | relative_url }}#cve-2026-137535">CVE-2026-137535</a> for the three reports disclosed on November 9.</p>
+        </div>
+      </li>
+      <li class="timeline-entry">
+        <div class="timeline-date">
+          <time datetime="2026-11-09">November 9</time>
+          <span>Advisories published</span>
+        </div>
+        <div>
+          <h3>ToolJet</h3>
+          <p>Three reports published: cross-workspace file disclosure, REST query metadata secret disclosure, and cross-workspace secret disclosure during OAuth URL generation.</p>
+        </div>
+      </li>
       <li class="timeline-entry">
         <div class="timeline-date">
           <time datetime="2026-10-08">October 8</time>

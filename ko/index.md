@@ -32,11 +32,11 @@ permalink: /ko/
     <dl class="metric-strip">
       <div>
         <dt>CVE ID가 부여된 취약점</dt>
-        <dd>9</dd>
+        <dd>12</dd>
       </div>
       <div>
         <dt>벤더가 확인한 성과</dt>
-        <dd>16</dd>
+        <dd>19</dd>
       </div>
       <div>
         <dt>학술대회 논문 수상</dt>
